@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 1,
+  "versionName": "1.0",
   "forceUpdate": false,
-  "releaseNotes": "Bug fixes and live tracking improvements.",
-  "apkUrl": "https://github.com/SadaShundori/sada-shundori-updates/releases/download/v1.1/sada-shundori-v1.1.apk"
+  "releaseNotes": "Auto-update system configured for future releases.",
+  "apkUrl": ""
 }
